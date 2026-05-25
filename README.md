@@ -103,7 +103,7 @@ flowchart LR
 
 ## Related repository
 
-Backend API: **[webhook-manager-backend](https://github.com)** — update URL after you create the repo.
+Backend API: **[webhook-manager-backend](https://github.com/Ratishnaik17/webhook-manager-backend)** (update if your GitHub username differs).
 
 ## Testing with simulator
 
